@@ -31,3 +31,9 @@
 * [ ] [Mage Armor](http://www.d20pfsrd.com/magic/all-spells/m/mage-armor)
 * [ ] [Mask Dweomer](http://www.d20pfsrd.com/magic/all-spells/m/mask-dweomer)
 * [ ] [Ray of Enfeeblement](http://www.d20pfsrd.com/magic/all-spells/r/ray-of-enfeeblement)
+
+ 2
+===
+
+* [ ] [Blood Transcription](http://www.d20pfsrd.com/magic/all-spells/b/blood-transcription)
+* [ ] [Cure Moderate Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-moderate-wounds)
