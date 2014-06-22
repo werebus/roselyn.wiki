@@ -11,6 +11,7 @@ Hexes
 -----
 * [Cackle](http://www.d20pfsrd.com/classes/base-classes/witch/hexes/common-hexes/hex-cackle-su)(su)
 * [Cauldron](http://www.d20pfsrd.com/classes/base-classes/witch/hexes/common-hexes/hex-cauldron-ex)(ex)
+* [Fortune](http://www.d20pfsrd.com/classes/base-classes/witch/hexes/common-hexes/hex-fortune-su)(su)
 * [Misfortune](http://www.d20pfsrd.com/classes/base-classes/witch/hexes/common-hexes/hex-misfortune-su)(su)
 * [Slumber](http://www.d20pfsrd.com/classes/base-classes/witch/hexes/common-hexes/hex-slumber-su)(su)
 
