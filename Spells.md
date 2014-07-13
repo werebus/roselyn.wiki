@@ -22,10 +22,12 @@
 ===
 
 * [ ] [Burning Hands](http://www.d20pfsrd.com/magic/all-spells/b/burning-hands)
+* [ ] [Cause Fear](http://www.d20pfsrd.com/magic/all-spells/c/cause-fear)
 * [ ] [Charm Person](http://www.d20pfsrd.com/magic/all-spells/c/charm-person)
 * [ ] [Command](http://www.d20pfsrd.com/magic/all-spells/c/command)
 * [ ] [Cure Light Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-light-wounds)
 * [ ] [Ear-Piercing Scream](http://www.d20pfsrd.com/magic/all-spells/e/ear-piercing-scream)
+* [ ] [Hypnotism](http://www.d20pfsrd.com/magic/all-spells/h/hypnotism)
 * [ ] [Identify](http://www.d20pfsrd.com/magic/all-spells/i/identify)
 * [ ] [Jump](http://www.d20pfsrd.com/magic/all-spells/j/jump) (patron)
 * [ ] [Mage Armor](http://www.d20pfsrd.com/magic/all-spells/m/mage-armor)
@@ -36,6 +38,7 @@
 ===
 
 * [ ] [Bear's Endurance](http://www.d20pfsrd.com/magic/all-spells/b/bear-s-endurance) (patron)
+* [ ] [Blindness/Deafness](http://www.d20pfsrd.com/magic/all-spells/b/blindness-deafness)
 * [ ] [Blood Transcription](http://www.d20pfsrd.com/magic/all-spells/b/blood-transcription)
 * [ ] [Cure Moderate Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-moderate-wounds)
 * [ ] [Death Knell](http://www.d20pfsrd.com/magic/all-spells/d/death-knell)
