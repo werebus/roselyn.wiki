@@ -43,3 +43,8 @@
 * [ ] [Cure Moderate Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-moderate-wounds)
 * [ ] [Death Knell](http://www.d20pfsrd.com/magic/all-spells/d/death-knell)
 * [ ] [Web](http://www.d20pfsrd.com/magic/all-spells/w/web)
+
+ 4
+===
+
+* [ ] ~~[Cure Serious Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-serious-wounds)~~
