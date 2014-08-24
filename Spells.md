@@ -44,6 +44,12 @@
 * [ ] [Death Knell](http://www.d20pfsrd.com/magic/all-spells/d/death-knell)
 * [ ] [Web](http://www.d20pfsrd.com/magic/all-spells/w/web)
 
+ 3
+===
+
+* [ ] [Lightning Bolt](http://www.d20pfsrd.com/magic/all-spells/l/lightning-bolt)
+* [ ] [Stinking Cloud](http://www.d20pfsrd.com/magic/all-spells/s/stinking-cloud)
+
  4
 ===
 
