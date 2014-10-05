@@ -47,8 +47,11 @@
  3
 ===
 
+* [ ] [Dispel Magic](http://www.d20pfsrd.com/magic/all-spells/d/dispel-magic)
+* [ ] [Fly](http://www.d20pfsrd.com/magic/all-spells/f/fly)
 * [ ] [Lightning Bolt](http://www.d20pfsrd.com/magic/all-spells/l/lightning-bolt)
 * [ ] [Stinking Cloud](http://www.d20pfsrd.com/magic/all-spells/s/stinking-cloud)
+* [ ] [Vampiric Touch](http://www.d20pfsrd.com/magic/all-spells/v/vampiric-touch)
 
  4
 ===
