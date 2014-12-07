@@ -47,6 +47,7 @@
  3
 ===
 
+* [ ] [Beast Shape I](http://www.d20pfsrd.com/magic/all-spells/b/beast-shape)(patron)
 * [ ] [Clairaudience-Clairvoyance](http://www.d20pfsrd.com/magic/all-spells/c/clairaudience-clairvoyance)
 * [ ] [Dispel Magic](http://www.d20pfsrd.com/magic/all-spells/d/dispel-magic)
 * [ ] [Fly](http://www.d20pfsrd.com/magic/all-spells/f/fly)
