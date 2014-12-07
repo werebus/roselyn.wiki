@@ -49,6 +49,7 @@
 
 * [ ] [Beast Shape I](http://www.d20pfsrd.com/magic/all-spells/b/beast-shape)(patron)
 * [ ] [Clairaudience-Clairvoyance](http://www.d20pfsrd.com/magic/all-spells/c/clairaudience-clairvoyance)
+* [ ] [Deep Slumber](http://www.d20pfsrd.com/magic/all-spells/d/deep-slumber)
 * [ ] [Dispel Magic](http://www.d20pfsrd.com/magic/all-spells/d/dispel-magic)
 * [ ] [Fly](http://www.d20pfsrd.com/magic/all-spells/f/fly)
 * [ ] [Lightning Bolt](http://www.d20pfsrd.com/magic/all-spells/l/lightning-bolt)
