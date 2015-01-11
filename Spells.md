@@ -29,6 +29,7 @@
 * [ ] [Ear-Piercing Scream](http://www.d20pfsrd.com/magic/all-spells/e/ear-piercing-scream)
 * [ ] [Hypnotism](http://www.d20pfsrd.com/magic/all-spells/h/hypnotism)
 * [ ] [Identify](http://www.d20pfsrd.com/magic/all-spells/i/identify)
+* [ ] [Inflict Light Wounds](http://www.d20pfsrd.com/magic/all-spells/i/inflict-light-wounds)
 * [ ] [Jump](http://www.d20pfsrd.com/magic/all-spells/j/jump) (patron)
 * [ ] [Mage Armor](http://www.d20pfsrd.com/magic/all-spells/m/mage-armor)
 * [ ] [Mask Dweomer](http://www.d20pfsrd.com/magic/all-spells/m/mask-dweomer)
