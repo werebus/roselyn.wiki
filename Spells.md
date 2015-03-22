@@ -61,4 +61,6 @@
  4
 ===
 
-* [ ] ~~[Cure Serious Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-serious-wounds)~~
+* [ ] [Cure Serious Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-serious-wounds)
+* [ ] [Enervation](http://www.d20pfsrd.com/magic/all-spells/e/enervation)
+* [ ] [Scrying](http://www.d20pfsrd.com/magic/all-spells/s/scrying)
