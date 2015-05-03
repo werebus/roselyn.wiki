@@ -43,6 +43,7 @@
 * [ ] [Blood Transcription](http://www.d20pfsrd.com/magic/all-spells/b/blood-transcription)
 * [ ] [Cure Moderate Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-moderate-wounds)
 * [ ] [Death Knell](http://www.d20pfsrd.com/magic/all-spells/d/death-knell)
+* [ ] [Scorching Ray (Electricity)](http://www.d20pfsrd.com/magic/all-spells/s/scorching-ray)
 * [ ] [Web](http://www.d20pfsrd.com/magic/all-spells/w/web)
 
  3
