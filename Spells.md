@@ -58,10 +58,13 @@
 * [ ] [Sleet Storm](http://www.d20pfsrd.com/magic/all-spells/s/sleet-storm)
 * [ ] [Stinking Cloud](http://www.d20pfsrd.com/magic/all-spells/s/stinking-cloud)
 * [ ] [Vampiric Touch](http://www.d20pfsrd.com/magic/all-spells/v/vampiric-touch)
+* [ ] [Walking Bomb](https://pathfinder-dragon-age-setting.obsidianportal.com/wikis/magic-changes)
 
  4
 ===
 
+* [ ] [Beast Shape II](http://www.d20pfsrd.com/magic/all-spells/b/beast-shape)(patron)
 * [ ] [Cure Serious Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-serious-wounds)
 * [ ] [Enervation](http://www.d20pfsrd.com/magic/all-spells/e/enervation)
 * [ ] [Scrying](http://www.d20pfsrd.com/magic/all-spells/s/scrying)
+* [ ] [Secure Shelter](http://www.d20pfsrd.com/magic/all-spells/s/secure-shelter)
