@@ -68,3 +68,9 @@
 * [ ] [Enervation](http://www.d20pfsrd.com/magic/all-spells/e/enervation)
 * [ ] [Scrying](http://www.d20pfsrd.com/magic/all-spells/s/scrying)
 * [ ] [Secure Shelter](http://www.d20pfsrd.com/magic/all-spells/s/secure-shelter)
+
+ 5
+===
+
+* [ ] [Cure Critical Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-critical-wounds)
+* [ ] [Mind Fog](http://www.d20pfsrd.com/magic/all-spells/m/mind-fog)
