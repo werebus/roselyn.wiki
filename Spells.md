@@ -103,6 +103,7 @@
 * [ ] [Dimensional Anchor](http://www.d20pfsrd.com/magic/all-spells/d/dimensional-anchor) (DS)
 * [ ] [Dragon's Breath](http://www.d20pfsrd.com/magic/all-spells/d/dragon-s-breath) (DS)
 * [ ] [Enervation](http://www.d20pfsrd.com/magic/all-spells/e/enervation)
+* [ ] [Fear](http://www.d20pfsrd.com/magic/all-spells/f/fear)
 * [ ] [Inflict Critical Wounds](http://www.d20pfsrd.com/magic/all-spells/i/inflict-critical-wounds) (DS)
 * [ ] [Scrying](http://www.d20pfsrd.com/magic/all-spells/s/scrying)
 * [ ] [Secure Shelter](http://www.d20pfsrd.com/magic/all-spells/s/secure-shelter)
