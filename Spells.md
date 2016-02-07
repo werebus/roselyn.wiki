@@ -110,5 +110,8 @@
  5
 ===
 
+* [ ] [Beast Shape III](http://www.d20pfsrd.com/magic/all-spells/b/beast-shape) (patron)
 * [ ] [Cure Critical Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-critical-wounds)
 * [ ] [Mind Fog](http://www.d20pfsrd.com/magic/all-spells/m/mind-fog)
+* [ ] [Overland Flight](http://www.d20pfsrd.com/magic/all-spells/o/overland-flight)
+* [ ] [Prying Eyes](http://www.d20pfsrd.com/magic/all-spells/p/prying-eyes)
