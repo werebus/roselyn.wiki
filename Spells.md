@@ -1,17 +1,21 @@
  0
 ===
 
+* [ ] [Acid Splash](http://www.d20pfsrd.com/magic/all-spells/a/acid-splash) (DS)
 * [ ] [Arcane Mark](http://www.d20pfsrd.com/magic/all-spells/a/arcane-mark)
 * [ ] [Bleed](http://www.d20pfsrd.com/magic/all-spells/b/bleed)
 * [ ] [Dancing Lights](http://www.d20pfsrd.com/magic/all-spells/d/dancing-lights)
 * [ ] [Daze](http://www.d20pfsrd.com/magic/all-spells/d/daze)
 * [ ] [Detect Magic](http://www.d20pfsrd.com/magic/all-spells/d/detect-magic)
 * [ ] [Detect Poison](http://www.d20pfsrd.com/magic/all-spells/d/detect-poison)
+* [ ] [Flare](http://www.d20pfsrd.com/magic/all-spells/f/flare) (DS)
 * [ ] [Guidance](http://www.d20pfsrd.com/magic/all-spells/g/guidance)
+* [ ] [Jolt](http://www.d20pfsrd.com/magic/rare-cantrips#TOC-Jolt) (DS)
 * [ ] [Light](http://www.d20pfsrd.com/magic/all-spells/l/light)
 * [ ] [Mending](http://www.d20pfsrd.com/magic/all-spells/m/mending)
 * [ ] [Message](http://www.d20pfsrd.com/magic/all-spells/m/message)
 * [ ] [Putrify Food and Drink](http://www.d20pfsrd.com/magic/all-spells/p/putrefy-food-and-drink)
+* [ ] [Ray of Frost](http://www.d20pfsrd.com/magic/all-spells/r/ray-of-frost) (DS)
 * [ ] [Read Magic](http://www.d20pfsrd.com/magic/all-spells/r/read-magic)
 * [ ] [Resistance](http://www.d20pfsrd.com/magic/all-spells/r/resistance)
 * [ ] [Spark](http://www.d20pfsrd.com/magic/all-spells/s/spark)
@@ -38,6 +42,7 @@
 * [ ] [Magic Weapon](http://www.d20pfsrd.com/magic/all-spells/m/magic-weapon) (DS)
 * [ ] [Mask Dweomer](http://www.d20pfsrd.com/magic/all-spells/m/mask-dweomer)
 * [ ] [Ray of Enfeeblement](http://www.d20pfsrd.com/magic/all-spells/r/ray-of-enfeeblement)
+* [ ] [Shield](http://www.d20pfsrd.com/magic/all-spells/s/shield) (DS)
 * [ ] [Shield of Faith](http://www.d20pfsrd.com/magic/all-spells/s/shield-of-faith) (DS)
 * [ ] [Shocking Grasp](http://www.d20pfsrd.com/magic/all-spells/s/shocking-grasp) (DS)
 * [ ] [True Strike](http://www.d20pfsrd.com/magic/all-spells/t/true-strike) (DS)
@@ -74,6 +79,8 @@
 * [ ] [Dispel Magic](http://www.d20pfsrd.com/magic/all-spells/d/dispel-magic)
 * [ ] [Fireball/Ball of Frost/Ball Lightning/Corrosive Blast](http://www.d20pfsrd.com/magic/all-spells/f/fireball) (DS)
 * [ ] [Fly](http://www.d20pfsrd.com/magic/all-spells/f/fly)
+* [ ] [Haste](http://www.d20pfsrd.com/magic/all-spells/h/haste) (DS)
+* [ ] [Hold Person](http://www.d20pfsrd.com/magic/all-spells/h/hold-person) (DS)
 * [ ] [Ice Spears](http://www.d20pfsrd.com/magic/all-spells/i/ice-spears) (DS)
 * [ ] [Inflict Serious Wounds](http://www.d20pfsrd.com/magic/all-spells/i/inflict-serious-wounds) (DS)
 * [ ] [Lightning Bolt](http://www.d20pfsrd.com/magic/all-spells/l/lightning-bolt)
@@ -90,8 +97,13 @@
 ===
 
 * [ ] [Beast Shape II](http://www.d20pfsrd.com/magic/all-spells/b/beast-shape) (patron)
+* [ ] [Charm Monster](http://www.d20pfsrd.com/magic/all-spells/c/charm-monster) (DS)
+* [ ] [Cure Critical Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-critical-wounds) (DS)
 * [ ] [Cure Serious Wounds](http://www.d20pfsrd.com/magic/all-spells/c/cure-serious-wounds)
+* [ ] [Dimensional Anchor](http://www.d20pfsrd.com/magic/all-spells/d/dimensional-anchor) (DS)
+* [ ] [Dragon's Breath](http://www.d20pfsrd.com/magic/all-spells/d/dragon-s-breath) (DS)
 * [ ] [Enervation](http://www.d20pfsrd.com/magic/all-spells/e/enervation)
+* [ ] [Inflict Critical Wounds](http://www.d20pfsrd.com/magic/all-spells/i/inflict-critical-wounds) (DS)
 * [ ] [Scrying](http://www.d20pfsrd.com/magic/all-spells/s/scrying)
 * [ ] [Secure Shelter](http://www.d20pfsrd.com/magic/all-spells/s/secure-shelter)
 
