@@ -120,5 +120,5 @@
  6
 ===
 
-* [ ][Cone of Cold](http://www.d20pfsrd.com/magic/all-spells/c/cone-of-cold)
+* [ ] [Cone of Cold](http://www.d20pfsrd.com/magic/all-spells/c/cone-of-cold)
 * [ ] [Greater Dispel Magic](http://www.d20pfsrd.com/magic/all-spells/d/dispel-magic)
