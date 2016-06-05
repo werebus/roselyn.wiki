@@ -116,3 +116,9 @@
 * [ ] [Mind Fog](http://www.d20pfsrd.com/magic/all-spells/m/mind-fog)
 * [ ] [Overland Flight](http://www.d20pfsrd.com/magic/all-spells/o/overland-flight)
 * [ ] [Prying Eyes](http://www.d20pfsrd.com/magic/all-spells/p/prying-eyes)
+
+ 6
+===
+
+* [ ][Cone of Cold](http://www.d20pfsrd.com/magic/all-spells/c/cone-of-cold)
+* [ ] [Greater Dispel Magic](http://www.d20pfsrd.com/magic/all-spells/d/dispel-magic)
