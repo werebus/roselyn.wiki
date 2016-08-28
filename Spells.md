@@ -122,3 +122,5 @@
 
 * [ ] [Cone of Cold](http://www.d20pfsrd.com/magic/all-spells/c/cone-of-cold)
 * [ ] [Greater Dispel Magic](http://www.d20pfsrd.com/magic/all-spells/d/dispel-magic)
+* [ ] [Mass Suggestion](http://www.d20pfsrd.com/magic/all-spells/s/suggestion)
+* [ ] [True Seeing](http://www.d20pfsrd.com/magic/all-spells/t/true-seeing)
